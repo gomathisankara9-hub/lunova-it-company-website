@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Lunova</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="--bg:url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1600')">
+<canvas id="stars"></canvas>
+
+<header>
+  <a href="index.html" class="logo">
+    <svg viewBox="0 0 48 48" width="42" height="42" aria-hidden="true">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#c9b8ff"/><stop offset="1" stop-color="#4f6bff"/>
+      </linearGradient></defs>
+      <path fill="url(#g)" d="M30 4a20 20 0 1 0 14 30A17 17 0 0 1 30 4z"/>
+      <circle cx="35" cy="15" r="3" fill="#c9b8ff"/>
+    </svg>
+    Lunova
+  </a>
+  <button id="menu" aria-label="Menu">☰</button>
+  <nav id="nav">
+    <a href="index.html" class="active" aria-current="page">Home</a><a href="about.html">About us</a><a href="projects.html">Our projects</a><a href="services.html">Our services</a><a href="contact.html">Contact us</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div>
+    <h1>Technology that lights up your next phase</h1>
+    <p>Lunova builds websites, apps, cloud and AI solutions for growing businesses.</p>
+    <a href="contact.html" class="btn">Start a project</a>
+  </div>
+  <div class="orbit"><div class="moon"></div><span></span></div>
+</section>
+
+<section class="carousel" aria-label="Highlights">
+  <div class="track">
+    <figure><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1400" alt="Global network"><figcaption>Cloud that reaches everywhere</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1400" alt="Circuit board"><figcaption>Engineering at the core</figcaption></figure>
+    <figure><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1400" alt="Cyber security"><figcaption>Security built in from day one</figcaption></figure>
+  </div>
+  <button class="prev" aria-label="Previous">‹</button>
+  <button class="next" aria-label="Next">›</button>
+  <div class="dots"></div>
+</section>
+
+<section>
+<h2>Why Lunova</h2>
+<div class="grid"><div class="card"><h3>Modern technology</h3><p>Cloud, AI and current web tools chosen to fit your goals.</p></div><div class="card"><h3>Clear communication</h3><p>Regular updates and demos, so you always know the progress.</p></div><div class="card"><h3>Long-term support</h3><p>We maintain and improve your product after launch.</p></div></div>
+</section>
+<section>
+<h2>Industries we build for</h2>
+<div class="grid"><div class="card"><h3>Retail</h3><p>Online stores and inventory tools.</p></div><div class="card"><h3>Education</h3><p>Learning portals and student apps.</p></div><div class="card"><h3>Healthcare</h3><p>Appointment and record systems.</p></div></div>
+</section>
+<section class="cta">
+<h2>Have an idea?</h2>
+<p>Tell us what you need and we will plan the next step together.</p>
+<a href="contact.html" class="btn">Talk to us</a>
+</section>
+</main>
+<footer>© 2026 Lunova. All rights reserved.developed by sankaragomathi.</footer>
+<script src="script.js"></script>
+</body>
+</html>
