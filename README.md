@@ -2,7 +2,7 @@
 A modern and responsive IT company website for LUNOVA, built using HTML,CSS and javascript
 
 ## About the Project
-LUNOVA 4 is a modern and responsive IT company website designed to showcase digital technology services, company information, and contact details.
+LUNOVA is a modern and responsive IT company website designed to showcase digital technology services, company information, and contact details.
 
 The website provides a clean user interface with an attractive design and easy navigation.
 
@@ -20,22 +20,22 @@ The website provides a clean user interface with an attractive design and easy n
 - Modern UI Design
 
 ## Services
-- Software Development
+- Mobile apps
 - Web Development
-- App Development
+- AI and automation
 - UI / UX Design
 - Cybersecurity
 - Cloud Solutions
 
 ## Technologies Used
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 - Google Fonts
 - Unsplash Images
 
 ## Project Structure
-LUNOVA-4/
+LUNOVA/
 │
 └── index.html
 
